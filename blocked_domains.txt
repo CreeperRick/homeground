@@ -1,0 +1,3 @@
+# one domain per line
+grabify.link
+iplogger.org
