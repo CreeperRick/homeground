@@ -15,6 +15,9 @@ add("Messages", ("welcome_on", "Send welcome messages", True),
     ("verify_reply", "After verifying", "Welcome home! 🐾"),
     ("quar_panel", "Quarantine panel", "You're in quarantine. Open a ticket to talk to staff."),
     ("ticket_msg", "New ticket ({user}, {server})", "{user} explain why you should be let in. Staff: use /release_user or /ban."))
+add("Messages", ("rules_ch", "Rules channel", "rules"),
+    ("rules_title", "Rules embed title", "📜 Nyrox's Home Ground Rules"),
+    ("rules_text", "Rules", "1. **No spam.** Don't flood chats, emojis or pings.\n2. **No slurs or hate speech.** Racism and discrimination aren't tolerated.\n3. **No NSFW content.** Includes images, links, roleplay, profile pictures and names.\n4. **No promotion.** No ads for servers, socials or products, also not in DMs.\n5. **No AI-generated media.** Art, images, videos or audio.\n6. **Listen to the admins and mods.** Disagree? Talk to them calmly.\n7. **No drama.** Keep personal beefs out of the server.\n8. **Don't be toxic.** Be kind and respect each other.\n9. **Be mindful of minors.** Keep it age-appropriate and report bad behaviour to staff.\n10. **Have fun!** 🐾\n\n*Breaking the rules can get you a warning, timeout, kick or ban.*"))
 add("Protection", ("automod_on", "Auto-mod", True), ("block_invites", "Block invite links", True),
     ("blocked", "Blocked domains, one per line", "grabify.link\niplogger.org"),
     ("max_mentions", "Max mentions per message", 5), ("spam_count", "Spam: messages", 5),

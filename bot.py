@@ -290,6 +290,17 @@ async def post_roles(i: discord.Interaction):
                           description="\n".join(lines) + "\n\nPress a button to add or remove a role."), view=view)
     await reply(i, f"Posted in {ch.mention}.")
 
+@command("administrator")
+async def post_rules(i: discord.Interaction):
+    await i.response.defer(ephemeral=True)
+    ch = channel(i.guild, cfg["rules_ch"])
+    if not ch: return await reply(i, "Rules channel not found.")
+    title = cfg["rules_title"][:256]
+    async for m in ch.history(limit=50):
+        if m.author == i.guild.me and m.embeds and m.embeds[0].title == title: await m.delete()
+    await ch.send(embed=discord.Embed(title=title, description=cfg["rules_text"], colour=0x00E5FF))
+    await reply(i, f"Posted in {ch.mention}.")
+
 @tree.error
 async def on_error(i, err):
     print("Command error:", repr(err))
