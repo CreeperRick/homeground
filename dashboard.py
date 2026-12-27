@@ -129,5 +129,5 @@ async def start(bot, db, release, guild_id):
     app.add_routes([web.get("/", index), web.post("/save", do_save), web.post("/release", do_release), web.post("/clear", do_clear)])
     runner = web.AppRunner(app)
     await runner.setup()
-    try: await web.TCPSite(runner, "0.0.0.0", int(os.getenv("DASHBOARD_PORT", "8080"))).start()
+    try: await web.TCPSite(runner, "0.0.0.0", int(os.getenv("DASHBOARD_PORT", "8085"))).start()
     except OSError as e: print("Dashboard could not start:", e)
